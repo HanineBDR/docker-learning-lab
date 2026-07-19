@@ -5,7 +5,9 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)](https://www.docker.com/)
 [![Python](https://img.shields.io/badge/Python-3.11+-3776AB?logo=python&logoColor=white)](https://python.org)
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-00C7B7?logo=netlify&logoColor=white)](https://docker-lab.netlify.app/)
 
+🚀 **[Try the Interactive Lab →](https://docker-lab.netlify.app/)**
 ---
 
 ## 📋 Table of Contents
